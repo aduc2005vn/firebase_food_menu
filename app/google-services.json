@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "420449819105",
+    "firebase_url": "https://foodmenu-727eb-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "foodmenu-727eb",
+    "storage_bucket": "foodmenu-727eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420449819105:android:a9e7f7349552fa2274daa0",
+        "android_client_info": {
+          "package_name": "com.example.foodmenu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATWXEKIiHq-9w1FJ44Rf4CYnsHUCKcbLQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
