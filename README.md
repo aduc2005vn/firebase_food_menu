@@ -2,7 +2,7 @@
 
 ## Tổng quan
 
-Ứng dụng **Food Menu** là một Android app được xây dựng bằng **Kotlin** và **Jetpack Compose**, cho phép người dùng xem danh sách các món ăn từ một API công khai. Ứng dụng xử lý đầy đủ 3 trạng thái: **Đang tải (Loading)**, **Thành công (Success)**, và **Lỗi (Error)** với nút Retry.
+Ứng dụng **Food Menu** là một Android app được xây dựng bằng **Jetpack Compose**, cho phép người dùng xem danh sách các món ăn từ một API công khai. Ứng dụng xử lý đầy đủ 3 trạng thái: **Đang tải (Loading)**, **Thành công (Success)**, và **Lỗi (Error)** với nút Retry.
 
 ## Cấu trúc dự án
 
